@@ -1,2 +1,0 @@
-name = dev Garg
-passowrd = hello world
